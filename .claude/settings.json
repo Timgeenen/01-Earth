@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm run dev)",
+      "Bash(git add *)",
+      "Bash(git commit -m *)",
+      "Bash(git checkout *)",
+      "Bash(git branch *)",
+      "Bash(git merge *)",
+      "Bash(* --version)",
+      "Bash(* --help *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(pnpm run build)",
+      "Bash(pnpm run preview)",
+      "Bash(git push *)",
+      "Bash(git checkout main)",
+      "Bash(git checkout staging)",
+      "Bash(git branch -d development)",
+      "Bash(git branch -d staging)"
+    ]
+  }
+}
